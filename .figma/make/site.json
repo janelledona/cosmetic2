@@ -1,0 +1,10 @@
+{
+  "description": "Manage cosmetics inventory, batches, expiry alerts, suppliers, and purchase orders in one system, helping retail teams prevent stockouts and streamline procurement.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
